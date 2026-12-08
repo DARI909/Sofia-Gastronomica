@@ -1,0 +1,8 @@
+{
+  "edition": 1,
+  "capacity": 300,
+  "required": ["id", "title", "sections", "quiz", "copy"],
+  "idRange": [1, 300],
+  "copyMaximumCharacters": 2000,
+  "categories": ["agricoltura", "ingredienti", "scienza alimentare", "cucina", "tecnica", "storia", "cultura gastronomica"]
+}
